@@ -29,11 +29,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/robobryce/pi-fast-mode.git"
+    "url": "git+https://github.com/brycelelbach/pi-fast-mode.git"
   },
-  "homepage": "https://github.com/robobryce/pi-fast-mode#readme",
+  "homepage": "https://github.com/brycelelbach/pi-fast-mode#readme",
   "bugs": {
-    "url": "https://github.com/robobryce/pi-fast-mode/issues"
+    "url": "https://github.com/brycelelbach/pi-fast-mode/issues"
   },
   "engines": {
     "node": ">=22.19.0"

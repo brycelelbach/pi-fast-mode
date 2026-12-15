@@ -19,7 +19,7 @@ This package intentionally provides only the stream handler. The provider's base
 Pin the installation to an immutable commit:
 
 ```bash
-pi install git:github.com/robobryce/pi-fast-mode@COMMIT
+pi install git:github.com/brycelelbach/pi-fast-mode@COMMIT
 ```
 
 Replace `COMMIT` with a full commit SHA from this repository. Pi loads `src/index.ts` through the package's `pi.extensions` metadata.
